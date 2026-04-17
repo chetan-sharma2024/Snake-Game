@@ -1,0 +1,111 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Open Sans", sans-serif;
+}
+
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    background: #E3F2FD;
+} 
+
+.main-container {
+    height: 70vmin;
+    /* vmin is also an unit of magerment. it take minmum ( display height or display width ) and consider it as 100% the set property like height or width as %.  */
+    width: 65vmin;
+    background-color: #293447;
+    border-radius: 5px;
+}
+
+.score-Section {
+    color: #b8c6cd;
+    font-size: 1.2rem;
+    font-weight: 500;
+    padding: 0.9rem 2rem;
+    display: flex;
+    justify-content: space-between;
+}
+
+.play-section {
+    background-color: #212837;
+    height: 100%;
+    width: 100%;
+    display: grid;
+    grid-template: repeat(30, 1fr) / repeat(30, 1fr);
+}
+
+.food {
+    background: red;
+}
+
+.snake-head {
+    background: blue;
+}
+
+.controls {
+    display: none;
+    /* making controls display none for large divises.  */
+    justify-content: space-between;
+}
+
+.controls span {
+    text-align: center;
+    width: calc(100%/4);
+    padding: 10px 0;
+    color: #B8C6DC;
+    background-color: #293447;
+    border-right: 1px solid #171b26;
+    cursor: pointer;
+}
+
+.controls span img {
+    height: 26px;
+}
+
+
+@media screen and (max-width: 750px) {
+    .main-container {
+        height: 70vh;
+        width: 50vw;
+    }
+
+    .score-Section {
+        font-size: 1rem;
+        padding: 0.7rem 1.5rem;
+    }
+
+    .controls {
+        display: flex;
+    }
+
+    .controls span {
+        padding: 8px 0;
+    }
+
+    .controls span img {
+        height: 24px;
+    }
+}
+
+@media screen and (max-width: 525px) {
+    .main-container {
+        height: 100vmin;
+        width: 80vmin;
+    }
+    .play-section {
+        height: 80%;
+    }
+}
+
+@media screen and (max-width: 360px) {
+    .main-container {
+        width: 90vw;
+        height: 70vh;
+    }
+}
